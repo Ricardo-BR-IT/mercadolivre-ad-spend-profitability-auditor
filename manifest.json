@@ -1,0 +1,29 @@
+{
+  "slug": "mercadolivre-ad-spend-profitability-auditor",
+  "name": "MercadoLivre Ad-Spend Profitability Auditor",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • E-commerce FinOps",
+  "pitch_summary": "Real-time side panel overlay that scrapes live Mercado Livre ad-spend data and cross-references it with Asaas/Bling ERP margins to calculate true net profit per SKU after platform fees, taxes, and shipping subsidies. Prevents 'hidden loss' by auto-triggering pause commands on campaigns where ROI drops below 15%.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_ad_spend_metrics",
+    "calculate_net_sku_margin",
+    "trigger_campaign_pause_threshold"
+  ],
+  "sample_payload": {
+    "sku_id": "ML-99283-X",
+    "ad_spend_daily": 450.5,
+    "platform_fee_rate": 0.16,
+    "shipping_subsidy_cost": 22.4,
+    "tax_burden_percentage": 0.085,
+    "target_roi_floor": 0.15,
+    "is_auto_pause_enabled": true
+  },
+  "scopes": [
+    "sidePanel",
+    "storage",
+    "scripting",
+    "identity"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIdRbeEx1dM1lO1ZN9N02K"
+}
